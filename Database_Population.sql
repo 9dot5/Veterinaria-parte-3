@@ -1,17 +1,17 @@
-﻿INSERT INTO person VALUES ('265165572', 'João Santos', 'Rua das Roseiras', 'Lisboa', 1000-578);
-INSERT INTO person VALUES ('143638292', 'Manuel Ribeiro', 'Avenida de Roma', 'Lisboa', 1050-234);
-INSERT INTO person VALUES ('213469202', 'Felismina Silva', 'Rua Fernando Pessoa', 'Loures', 2660-764);
-INSERT INTO person VALUES ('168291010', 'Maria Castelo', 'Avenida de Sintra', 'Cascais', 2050-123);
-INSERT INTO person VALUES ('151140192', 'Luís Filpe Vieira', 'Rua Costa Reis', 'Belas', 2605-203);
-INSERT INTO person VALUES ('243526010', 'Ana Brito', 'Avenida dos Estados Unidos da América', 'Lisboa', 1100-324);
-INSERT INTO person VALUES ('156789766', 'Joana Gaspar', 'Avenida Rovisco Pais', 'Lisboa', 1050-578);
-INSERT INTO person VALUES ('215969101', 'Gonçalo Sousa', 'Rua dos Açores', 'Oeiras', 1780-961);
-INSERT INTO person VALUES ('079179295', 'John Smith', 'Rua das Silveiras', 'Oeiras', 1810-719);
-INSERT INTO person VALUES ('197519205', 'Bruno Carvalho', 'Avenida Eusébio da Silva Ferreira', 'Lisboa', 1500-313);
-INSERT INTO person VALUES ('232195969', 'Rita Nunes', 'Rua do Bojador', 'Lisboa', 1990-231);
-INSERT INTO person VALUES ('062518919', 'Bernardo Ramos', 'Avenida Alexandre Salles', 'Amadora', 2720-012);
-INSERT INTO person VALUES ('125689120', 'Luís Gonçalves', 'Rua da Eira', 'Rabo de Peixe', 9600-140);
-INSERT INTO person VALUES ('102580185', 'António Domingues', 'Avenida Fontes Pereira de Melo', 'Lisboa', 1050-102);
+INSERT INTO person VALUES ('265165572', 'João Santos', 'Rua das Roseiras', 'Lisboa', '1000-578');
+INSERT INTO person VALUES ('143638292', 'Manuel Ribeiro', 'Avenida de Roma', 'Lisboa', '1050-234');
+INSERT INTO person VALUES ('213469202', 'Felismina Silva', 'Rua Fernando Pessoa', 'Loures', '2660-764');
+INSERT INTO person VALUES ('168291010', 'Maria Castelo', 'Avenida de Sintra', 'Cascais', '2050-123');
+INSERT INTO person VALUES ('151140192', 'Luís Filpe Vieira', 'Rua Costa Reis', 'Belas', '2605-203');
+INSERT INTO person VALUES ('243526010', 'Ana Brito', 'Avenida dos Estados Unidos da América', 'Lisboa', '1100-324');
+INSERT INTO person VALUES ('156789766', 'Joana Gaspar', 'Avenida Rovisco Pais', 'Lisboa', '1050-578');
+INSERT INTO person VALUES ('215969101', 'Gonçalo Sousa', 'Rua dos Açores', 'Oeiras', '1780-961');
+INSERT INTO person VALUES ('079179295', 'John Smith', 'Rua das Silveiras', 'Oeiras', '1810-719');
+INSERT INTO person VALUES ('197519205', 'Bruno Carvalho', 'Avenida Eusébio da Silva Ferreira', 'Lisboa', '1500-313');
+INSERT INTO person VALUES ('232195969', 'Rita Nunes', 'Rua do Bojador', 'Lisboa', '1990-231');
+INSERT INTO person VALUES ('062518919', 'Bernardo Ramos', 'Avenida Alexandre Salles', 'Amadora', '2720-012');
+INSERT INTO person VALUES ('125689120', 'Luís Gonçalves', 'Rua da Eira', 'Rabo de Peixe', '9600-140');
+INSERT INTO person VALUES ('102580185', 'António Domingues', 'Avenida Fontes Pereira de Melo', 'Lisboa', '1050-102');
 
 INSERT INTO phone_number VALUES ('265165572', '931457963');
 INSERT INTO phone_number VALUES ('143638292', '965867959');
@@ -174,41 +174,41 @@ INSERT INTO consult_diagnosis VALUES ('CBR-650', 'Tareco','213469202', '2018-02-
 INSERT INTO consult_diagnosis VALUES ('BTR-666', 'Rex','151140192', '2015-07-14 09:03:10');
 INSERT INTO consult_diagnosis VALUES ('PTA-659', 'Simão', '143638292', '2013-05-20 11:07:42');
 
-INSERT INTO medication VALUE ('bleedstoper','ucbpharma','20g');
-INSERT INTO medication VALUE ('bonehealer','ucbpharma','50g');
-INSERT INTO medication VALUE ('vomittium','medinfar','35g');
-INSERT INTO medication VALUE ('belaxe','medinfar','24g');
+INSERT INTO medication VALUES ('bleedstoper','ucbpharma','20g');
+INSERT INTO medication VALUES ('bonehealer','ucbpharma','50g');
+INSERT INTO medication VALUES ('vomittium','medinfar','35g');
+INSERT INTO medication VALUES ('belaxe','medinfar','24g');
 
-INSERT INTO prescription VALUE ('AKR-016','Tareco','213469202', '2015-01-31 17:12:10','bleedstoper','ucbpharma','20g','three times per day');
-INSERT INTO prescription VALUE ('CBR-650','Tareco','213469202', '2018-02-17 17:20:15','bonehealer','ucbpharma','50g','8 on 8 hours');
-INSERT INTO prescription VALUE ('BTR-666','Rex','151140192', '2015-07-14 09:03:10','belaxe','medinfar','24g','two times per day');
-INSERT INTO prescription VALUE ('PTA-659','Simão', '143638292', '2013-05-20 11:07:42','belaxe','medinfar','24g','after vomiting');
+INSERT INTO prescription VALUES ('AKR-016','Tareco','213469202', '2015-01-31 17:12:10','bleedstoper','ucbpharma','20g','three times per day');
+INSERT INTO prescription VALUES ('CBR-650','Tareco','213469202', '2018-02-17 17:20:15','bonehealer','ucbpharma','50g','8 on 8 hours');
+INSERT INTO prescription VALUES ('BTR-666','Rex','151140192', '2015-07-14 09:03:10','belaxe','medinfar','24g','two times per day');
+INSERT INTO prescription VALUES ('PTA-659','Simão', '143638292', '2013-05-20 11:07:42','belaxe','medinfar','24g','after vomiting');
 
-INSERT INTO indicators VALUE ('Calcium', '9.75', 'milligrams/deciliter', 'Mineral');
-INSERT INTO indicators VALUE ('Hemoglobin', '15', 'grams/deciliter', 'Hemoglobin delivers oxygen from the lungs to the entire body');
-INSERT INTO indicators VALUE ('Platelet count', '275', 'milliliters', 'Platelets are small portions of cells involved in blood clotting');
-INSERT INTO indicators VALUE ('PH', '6.5', '', 'This indicates how acid is the urine or how alkaline');
-INSERT INTO indicators VALUE ('Iron', '150', 'milligrams', 'Total amount of iron in the bloodstream');
-INSERT INTO indicators VALUE ('Zinc', '101', 'milligrams', 'Total amount of Zinc in the bloodstream');
-INSERT INTO indicators VALUE ('Potassium', '132', 'milligrams', 'Total amount of Potassium in the bloodstream');
-INSERT INTO indicators VALUE ('Sodium', '52', 'milligrams', 'Total amount of Sodium in the bloodstream');
+INSERT INTO indicators VALUES ('Calcium', '9.75', 'milligrams/deciliter', 'Mineral');
+INSERT INTO indicators VALUES ('Hemoglobin', '15', 'grams/deciliter', 'Hemoglobin delivers oxygen from the lungs to the entire body');
+INSERT INTO indicators VALUES ('Platelet count', '275', 'milliliters', 'Platelets are small portions of cells involved in blood clotting');
+INSERT INTO indicators VALUES ('PH', '6.5', '', 'This indicates how acid is the urine or how alkaline');
+INSERT INTO indicators VALUES ('Iron', '150', 'milligrams', 'Total amount of iron in the bloodstream');
+INSERT INTO indicators VALUES ('Zinc', '101', 'milligrams', 'Total amount of Zinc in the bloodstream');
+INSERT INTO indicators VALUES ('Potassium', '132', 'milligrams', 'Total amount of Potassium in the bloodstream');
+INSERT INTO indicators VALUES ('Sodium', '52', 'milligrams', 'Total amount of Sodium in the bloodstream');
 
-INSERT INTO procedures VALUE ('Nemo','213469202', '2017-11-11 20:13:12', '1','Close a wound with stitches');
-INSERT INTO procedures VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '1','Leg X-Ray');
-INSERT INTO procedures VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Blood Test');
-INSERT INTO procedures VALUE ('Fluffy', '243526010', '2018-08-23 15:32:53', '1','Sterilization operation');
-INSERT INTO procedures VALUE ('Simão', '143638292', '2007-01-04 11:24:17', '1','Deworming');
+INSERT INTO procedures VALUES ('Nemo','213469202', '2017-11-11 20:13:12', '1','Close a wound with stitches');
+INSERT INTO procedures VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '1','Leg X-Ray');
+INSERT INTO procedures VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Blood Test');
+INSERT INTO procedures VALUES ('Fluffy', '243526010', '2018-08-23 15:32:53', '1','Sterilization operation');
+INSERT INTO procedures VALUES ('Simão', '143638292', '2007-01-04 11:24:17', '1','Deworming');
 
-INSERT INTO performed VALUE ('Nemo','213469202', '2017-11-11 20:13:12', '1','232195969');
-INSERT INTO performed VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '1','125689120');
-INSERT INTO performed VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '2','125689120');
-INSERT INTO performed VALUE ('Fluffy', '243526010', '2018-08-23 15:32:53', '1','125689120');
-INSERT INTO performed VALUE ('Simão', '143638292', '2007-01-04 11:24:17', '1','232195969');
+INSERT INTO performed VALUES ('Nemo','213469202', '2017-11-11 20:13:12', '1','232195969');
+INSERT INTO performed VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '1','125689120');
+INSERT INTO performed VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '2','125689120');
+INSERT INTO performed VALUES ('Fluffy', '243526010', '2018-08-23 15:32:53', '1','125689120');
+INSERT INTO performed VALUES ('Simão', '143638292', '2007-01-04 11:24:17', '1','232195969');
 
-INSERT INTO radiography VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '1','Ficheiro1');
+INSERT INTO radiography VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '1','Ficheiro1');
 
-INSERT INTO test_procedure VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Blood');
+INSERT INTO test_procedure VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Blood');
 
-INSERT INTO produced_indicator VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Calcium', '6');
-INSERT INTO produced_indicator VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Hemoglobin', '14');
-INSERT INTO produced_indicator VALUE ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Platelet Count', '250');
+INSERT INTO produced_indicator VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Calcium', '6');
+INSERT INTO produced_indicator VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Hemoglobin', '14');
+INSERT INTO produced_indicator VALUES ('Tareco', '213469202', '2015-01-31 17:12:10', '2','Platelet count', '250');
